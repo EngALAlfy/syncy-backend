@@ -1,7 +1,7 @@
 # Syncy
 
 > [!NOTE]
-> This is an older personal project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
+> This is an older project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
 
 Syncy is an all-in-one productivity app designed to streamline your daily tasks and organize your digital life. With robust features such as encrypted MySQL data storage, Laravel backend, and Flutter for Android and desktop versions, Syncy is your go-to solution for managing accounts, keys, visas, notes, todos, contacts, mails, and files with ease.
 
